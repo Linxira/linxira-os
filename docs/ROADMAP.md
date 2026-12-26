@@ -4,8 +4,9 @@
 
 ## 目标
 
-发布一个可安装的桌面 ISO：Arch 官方包为基线，加上我们自己的系统组件（含 Zeta 完整版），
+发布一个可安装的桌面 ISO：Arch 官方包为基线，加上我们自己的系统组件（含 Zeta Terminal），
 双内核（`linux` / `linux-lts`），Btrfs + Timeshift 快照，首次启动即可用。
+Bio SDK 与知识库为选装软件，不进入默认基线。
 
 正式版的定义以 [`RELEASE_STANDARD.md`](RELEASE_STANDARD.md) 为准：7 个验收门全部通过，
 并且每个发布的 ISO 有一份可校验的 release manifest。
@@ -18,8 +19,8 @@
 （第三方声明、源码提供、许可清单）和 release manifest 草稿。
 
 - [x] 自研包链路（CI 构建、签名、同步到 `[linxira]`）
-- [x] Zeta 完整版进入独立仓（`[linxira-zeta]`，签名可校验）
-- [x] 目标系统默认安装 Zeta，并登记附加仓以便随 `update` 升级
+- [x] Zeta Terminal 进入独立仓（`[linxira-zeta]`，签名可校验）；Agent/IDE 由 Terminal 管理
+- [x] 目标系统桌面默认安装 Zeta Terminal，并登记附加仓以便随 `update` 升级
 - [x] 构建期生成许可三件套（WSL 镜像已验证）
 - [ ] ISO 用新包集实跑一遍（当前测试镜像 2026.12.05，仍为测试版）
 - [ ] 构建期生成 release manifest（字段见 `releases/manifest.schema.json`）
