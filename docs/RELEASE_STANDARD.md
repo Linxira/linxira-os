@@ -19,7 +19,7 @@
 
 ```
 源仓改 VERSION → release.yml 建 v-tag Release → packages/auto-bump.yml 扫描建 PR
-→ 自动 squash 合并 → packages.yml 构建 + 签名 → 同步到 Linxira-OS/linxira-packages
+→ 自动 squash 合并 → packages.yml 构建 + 签名 → 同步到 Linxira/linxira-packages
 ```
 
 - **排除**:calamares / shelly(外部上游)、`linxira-zeta`(独立,稳定前进链)。

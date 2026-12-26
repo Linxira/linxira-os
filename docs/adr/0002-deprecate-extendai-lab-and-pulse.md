@@ -3,7 +3,7 @@
 - **Status:** Accepted
 - **Date:** 2026-12-10
 - **Deciders:** 用户（所有者）
-- **Links:** [`governance/repositories.yaml`](../../governance/repositories.yaml)、[`linxira-wiki/docs/software/index.md`](https://github.com/Linxira-OS/linxira-wiki/blob/main/docs/software/index.md)、[0001](0001-registry-schema-owner-and-deleted.md)
+- **Links:** [`governance/repositories.yaml`](../../governance/repositories.yaml)、[`linxira-wiki/docs/software/index.md`](https://github.com/Linxira/linxira-wiki/blob/main/docs/software/index.md)、[0001](0001-registry-schema-owner-and-deleted.md)
 
 ## Context
 
@@ -11,7 +11,7 @@
 `BOHUYESHAN-APB` 维护，并被所有者主动移出 `Linxira-OS` 组织。它们承载的 CLI、Studio、
 AI 助手能力已经由 Zeta 承担，因此这三个仓库不再是产品线的一部分。
 
-归位时它们被误迁回 `Linxira-OS` 组织，并在 registry 中登记为 `owner: Linxira-OS`、
+归位时它们被误迁回 `Linxira-OS` 组织，并在 registry 中登记为 `owner: Linxira`、
 `lifecycle: independent`。这与所有者“已移出组织”的决定相反，也会让读者误以为它们仍是
 组织内独立维护的活跃项目。所有者随后纠正：仓库归属保持个人账号，登记改为 `deprecated`，
 并在 GitHub 上归档。

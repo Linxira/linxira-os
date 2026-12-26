@@ -14,7 +14,7 @@
   `linxira-niri-noctalia`、`linxira-settings`、`linxira-wallpapers`）在 GitHub 上已不存在；
   `linxira-hello`、`linxira-iso` 两个 `deprecated` 条目同样为 404。把已消失的仓库继续标成
   `paused`，会让读者误以为它们只是暂停写入、随时可恢复。
-- **6 个未登记仓**：GitHub org 中真实存在但 registry 没有条目——`Linxira-OS/.github`、
+- **6 个未登记仓**：GitHub org 中真实存在但 registry 没有条目——`Linxira/.github`、
   `TSP-sdk`、`linxira-bio-sdk`、`linxira-knowledge-base`、`linxira-plymouth-theme`、
   `linxira-zeta`。其中 `linxira-plymouth-theme` 是 ISO 构建硬依赖（`build-direct-iso.sh`
   缺少 `linxira.plymouth` 会直接 `exit 2`），漏登记会掩盖构建输入。
@@ -38,7 +38,7 @@
    `linxira-hello`、`linxira-iso` 虽为 404，仍按 `deprecated` 记录。
 4. 8 个 404 配置仓改为 `lifecycle: deleted`；补登 `linxira-plymouth-theme`（active，构建期输入，
    非包）、`linxira-bio-sdk`、`linxira-knowledge-base`、`linxira-zeta`、`TSP-sdk`（均 independent）；
-   `Linxira-OS/.github` 因现有 schema 无法表达“组织配置仓无 owns 语义”，只写注释、不登记。
+   `Linxira/.github` 因现有 schema 无法表达“组织配置仓无 owns 语义”，只写注释、不登记。
 5. 本决策只调整登记模型。GitHub 仓库删除/归档与本地目录清理是独立动作，本次不执行、不回溯
    重建任何已消失的仓库。
 

@@ -3,7 +3,7 @@
 - **Status:** Accepted
 - **Date:** 2026-12-19
 - **Deciders:** 用户（所有者）
-- **Links:** [`docs/ROADMAP.md`](../ROADMAP.md)、[`docs/EDITIONS.md`](../EDITIONS.md)、[`README.md`](../../README.md)、[`linxira-wiki/docs/editions.md`](https://github.com/Linxira-OS/linxira-wiki/blob/master/docs/editions.md)
+- **Links:** [`docs/ROADMAP.md`](../ROADMAP.md)、[`docs/EDITIONS.md`](../EDITIONS.md)、[`README.md`](../../README.md)、[`linxira-wiki/docs/editions.md`](https://github.com/Linxira/linxira-wiki/blob/master/docs/editions.md)
 
 ## Context
 
@@ -54,4 +54,4 @@ Arch Linux ARM 版本此前列在路线图的「发布后再考虑 / 计划中�
 - 路线图：[`docs/ROADMAP.md`](../ROADMAP.md)
 - 版本与构建策略：[`docs/EDITIONS.md`](../EDITIONS.md)
 - 架构范围：[`docs/ARCHITECTURE.md`](../ARCHITECTURE.md)
-- 用户文档：[`linxira-wiki/docs/editions.md`](https://github.com/Linxira-OS/linxira-wiki/blob/master/docs/editions.md)
+- 用户文档：[`linxira-wiki/docs/editions.md`](https://github.com/Linxira/linxira-wiki/blob/master/docs/editions.md)

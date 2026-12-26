@@ -3,7 +3,7 @@
 > **Name notice:** Linxira OS is unrelated to LinxISA, linx-isa, or any custom
 > instruction-set architecture project. It is an independent Linux distribution.
 >
-> **Brand notice:** Linxira™, Linxira OS™, Origin Frame™, Zeta™, and the Zeta LZ mark™ are unregistered trademarks and brand assets claimed through use by the Linxira OS project. Forks must rename and replace the marks. See the [Brand Asset Policy](https://linxira.github.io/en/docs/brand-assets/) and [TRADEMARKS.md](https://github.com/Linxira-OS/linxira-artwork/blob/master/TRADEMARKS.md).
+> **Brand notice:** Linxira™, Linxira OS™, Origin Frame™, Zeta™, and the Zeta LZ mark™ are unregistered trademarks and brand assets claimed through use by the Linxira OS project. Forks must rename and replace the marks. See the [Brand Asset Policy](https://linxira.github.io/en/docs/brand-assets/) and [TRADEMARKS.md](https://github.com/Linxira/linxira-artwork/blob/master/TRADEMARKS.md).
 
 **Linxira OS is a Linux workstation distribution for scientific and AI
 workflows.**
@@ -56,32 +56,32 @@ conflict with the Phase 1 architecture, the Phase 1 document is authoritative.
 
 ### Distribution
 
-- [linxira-artwork](https://github.com/Linxira-OS/linxira-artwork)
-- [linxira-wiki](https://github.com/Linxira-OS/linxira-wiki)
-- [Linxira-OS.github.io](https://github.com/Linxira-OS/Linxira-OS.github.io)
-- [linxira-iso-direct](https://github.com/Linxira-OS/linxira-iso-direct)
-- [packages](https://github.com/Linxira-OS/packages)
+- [linxira-artwork](https://github.com/Linxira/linxira-artwork)
+- [linxira-wiki](https://github.com/Linxira/linxira-wiki)
+- [Linxira-OS.github.io](https://github.com/Linxira/Linxira.github.io)
+- [linxira-iso-direct](https://github.com/Linxira/linxira-iso-direct)
+- [packages](https://github.com/Linxira/packages)
 
 ### System Software
 
-- [linxira-welcome](https://github.com/Linxira-OS/linxira-welcome)
-- [linxira-package-center](https://github.com/Linxira-OS/linxira-package-center)
-- [linxira-config-hub](https://github.com/Linxira-OS/linxira-config-hub)
-- [linxira-components](https://github.com/Linxira-OS/linxira-components)
-- [linxira-catalog](https://github.com/Linxira-OS/linxira-catalog)
-- [linxira-hooks](https://github.com/Linxira-OS/linxira-hooks)
+- [linxira-welcome](https://github.com/Linxira/linxira-welcome)
+- [linxira-package-center](https://github.com/Linxira/linxira-package-center)
+- [linxira-config-hub](https://github.com/Linxira/linxira-config-hub)
+- [linxira-components](https://github.com/Linxira/linxira-components)
+- [linxira-catalog](https://github.com/Linxira/linxira-catalog)
+- [linxira-hooks](https://github.com/Linxira/linxira-hooks)
 
 ### Bioinformatics
 
-- [linxira-bio-sdk](https://github.com/Linxira-OS/linxira-bio-sdk) — Local-first bioinformatics analysis platform with 50+ analysis capabilities
-  - [Website](https://linxira.github.io/bio-sdk/) · [Wiki](https://github.com/Linxira-OS/linxira-bio-sdk/wiki)
+- [linxira-bio-sdk](https://github.com/Linxira/linxira-bio-sdk) — Local-first bioinformatics analysis platform with 50+ analysis capabilities
+  - [Website](https://linxira.github.io/bio-sdk/) · [Wiki](https://github.com/Linxira/linxira-bio-sdk/wiki)
 
 ### Independent AI Projects
 
 - [extendai-lab-Studio](https://github.com/BOHUYESHAN-APB/extendai-lab-Studio) — archived; superseded by Zeta
 - [extendai-lab-cli](https://github.com/BOHUYESHAN-APB/extendai-lab-cli) — archived; superseded by Zeta
 - [linxira-pulse](https://github.com/BOHUYESHAN-APB/linxira-pulse) — archived; superseded by Zeta
-- [linxira-skills](https://github.com/Linxira-OS/linxira-skills)
+- [linxira-skills](https://github.com/Linxira/linxira-skills)
 
 ## Independence and Third-Party Trademarks
 
@@ -91,7 +91,7 @@ conflict with the Phase 1 architecture, the Phase 1 document is authoritative.
 
 ## 简体中文
 
-> **品牌声明：** Linxira™、Linxira OS™、Origin Frame（原点框）™、Zeta™ 与 Zeta LZ 标识™ 是 Linxira OS 项目通过使用主张的未注册商标与品牌资产。衍生发行版必须改名并更换标识。详见[品牌资产政策](https://linxira.github.io/zh/docs/brand-assets/)与 [TRADEMARKS.md](https://github.com/Linxira-OS/linxira-artwork/blob/master/TRADEMARKS.md)。
+> **品牌声明：** Linxira™、Linxira OS™、Origin Frame（原点框）™、Zeta™ 与 Zeta LZ 标识™ 是 Linxira OS 项目通过使用主张的未注册商标与品牌资产。衍生发行版必须改名并更换标识。详见[品牌资产政策](https://linxira.github.io/zh/docs/brand-assets/)与 [TRADEMARKS.md](https://github.com/Linxira/linxira-artwork/blob/master/TRADEMARKS.md)。
 
 **Linxira OS 是一个面向科研与 AI 工作流的 Linux 工作站发行版。**
 

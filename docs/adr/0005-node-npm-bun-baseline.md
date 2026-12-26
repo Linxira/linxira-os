@@ -3,7 +3,7 @@
 - **Status:** Accepted
 - **Date:** 2026-12-22
 - **Deciders:** 用户（所有者）
-- **Links:** [`linxira-iso-direct/target-packages.x86_64`](https://github.com/Linxira-OS/linxira-iso-direct/blob/main/target-packages.x86_64)、[`linxira-wsl/wsl-packages.x86_64`](https://github.com/Linxira-OS/linxira-wsl/blob/main/wsl-packages.x86_64)、[`PHASE1_ARCHITECTURE.md`](../PHASE1_ARCHITECTURE.md)
+- **Links:** [`linxira-iso-direct/target-packages.x86_64`](https://github.com/Linxira/linxira-iso-direct/blob/main/target-packages.x86_64)、[`linxira-wsl/wsl-packages.x86_64`](https://github.com/Linxira/linxira-wsl/blob/main/wsl-packages.x86_64)、[`PHASE1_ARCHITECTURE.md`](../PHASE1_ARCHITECTURE.md)
 
 ## Context
 
@@ -58,6 +58,6 @@ Linxira OS 定位为 AI 原生系统。AI 编码代理、编辑器扩展与大�
 ## Links
 
 - [`PHASE1_ARCHITECTURE.md`](../PHASE1_ARCHITECTURE.md)（第 12 节，已按本 ADR 修订）
-- [`linxira-iso-direct/target-packages.x86_64`](https://github.com/Linxira-OS/linxira-iso-direct/blob/main/target-packages.x86_64)
-- [`linxira-wsl/wsl-packages.x86_64`](https://github.com/Linxira-OS/linxira-wsl/blob/main/wsl-packages.x86_64)
+- [`linxira-iso-direct/target-packages.x86_64`](https://github.com/Linxira/linxira-iso-direct/blob/main/target-packages.x86_64)
+- [`linxira-wsl/wsl-packages.x86_64`](https://github.com/Linxira/linxira-wsl/blob/main/wsl-packages.x86_64)
 - [`@linxiraos/zeta`](https://www.npmjs.com/package/@linxiraos/zeta)、[`@linxiraos/ide`](https://www.npmjs.com/package/@linxiraos/ide)
