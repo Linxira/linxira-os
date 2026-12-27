@@ -62,3 +62,5 @@ Context/Decision 正文。
 | 0008 | 废弃稿件采用 CC BY-NC-SA 4.0，正式稿件保留自有协议 | Superseded by 0010 | 2026-12-27 | [0008-deprecated-draft-cc-by-nc-sa.md](0008-deprecated-draft-cc-by-nc-sa.md) |
 | 0009 | 明确 CC BY-NC-SA 4.0 废稿许可的商业使用边界 | Superseded by 0010 | 2026-12-27 | [0009-cc-by-nc-sa-commercial-use-boundary.md](0009-cc-by-nc-sa-commercial-use-boundary.md) |
 | 0010 | 后续退役角色稿不自动套用 CC 协议 | Accepted | 2026-12-27 | [0010-future-retired-artwork-license-per-case.md](0010-future-retired-artwork-license-per-case.md) |
+| 0011 | 拆分角色样貌与品牌标识许可，主宣传采用无 Logo 干净人设图 | Accepted | 2026-12-27 | [0011-character-artwork-and-brand-mark-layer-split.md](0011-character-artwork-and-brand-mark-layer-split.md) |
+| 0012 | 默认公开展示面仅使用无 Logo 干净图并编号预留待补槽位 | Accepted | 2026-12-27 | [0012-clean-public-display-and-numbered-slots.md](0012-clean-public-display-and-numbered-slots.md) |
