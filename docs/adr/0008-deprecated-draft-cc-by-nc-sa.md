@@ -1,6 +1,6 @@
 # 0008: 废弃稿件采用 CC BY-NC-SA 4.0，正式稿件保留自有协议
 
-- **Status:** Accepted
+- **Status:** Superseded by 0010
 - **Date:** 2026-12-27
 - **Deciders:** 用户（所有者）
 - **Links:** [`linxira-artwork/characters/linxira.md`](https://github.com/Linxira/linxira-artwork/blob/master/characters/linxira.md)、[`linxira-artwork/TRADEMARKS.md`](https://github.com/Linxira/linxira-artwork/blob/master/TRADEMARKS.md)、`linxira-artwork/characters/linxira/archive/v1-deprecated/LICENSE.txt`

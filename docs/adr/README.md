@@ -59,4 +59,6 @@ Context/Decision 正文。
 | 0005 | 在标准目标基线与 WSL 预装 Node.js、npm 和 Bun | Accepted | 2026-12-22 | [0005-node-npm-bun-baseline.md](0005-node-npm-bun-baseline.md) |
 | 0006 | 桌面只预装 Zeta Terminal，Agent/IDE 由 Terminal 管理 | Accepted | 2026-12-27 | [0006-zeta-terminal-only-desktop.md](0006-zeta-terminal-only-desktop.md) |
 | 0007 | 将 Bio SDK 与知识库改为选装软件 | Accepted | 2026-12-27 | [0007-optional-bio-sdk-and-handbook.md](0007-optional-bio-sdk-and-handbook.md) |
-| 0008 | 废弃稿件采用 CC BY-NC-SA 4.0，正式稿件保留自有协议 | Accepted | 2026-12-27 | [0008-deprecated-draft-cc-by-nc-sa.md](0008-deprecated-draft-cc-by-nc-sa.md) |
+| 0008 | 废弃稿件采用 CC BY-NC-SA 4.0，正式稿件保留自有协议 | Superseded by 0010 | 2026-12-27 | [0008-deprecated-draft-cc-by-nc-sa.md](0008-deprecated-draft-cc-by-nc-sa.md) |
+| 0009 | 明确 CC BY-NC-SA 4.0 废稿许可的商业使用边界 | Superseded by 0010 | 2026-12-27 | [0009-cc-by-nc-sa-commercial-use-boundary.md](0009-cc-by-nc-sa-commercial-use-boundary.md) |
+| 0010 | 后续退役角色稿不自动套用 CC 协议 | Accepted | 2026-12-27 | [0010-future-retired-artwork-license-per-case.md](0010-future-retired-artwork-license-per-case.md) |
