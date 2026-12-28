@@ -1,8 +1,8 @@
-# Linxira OS Product Architecture v3.0
+# Linxira Product Architecture v3.0
 
 ## 1. Product Definition
 
-Linxira OS is an independent scientific and AI workstation distribution built
+Linxira is an independent scientific and AI workstation distribution built
 directly from Arch Linux packages and tooling. It combines a reproducible Arch
 host, a graphical installer, system rollback, and optional scientific profiles.
 

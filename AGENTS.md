@@ -1,4 +1,4 @@
-# Linxira OS 工作区 · Agent 开发规范
+# Linxira 工作区 · Agent 开发规范
 
 > 本文件是工作区级 Agent 开发规范的**云端副本**,与工作区根目录
 > `F:\Linxira-OS\AGENTS.md` 保持一致;工作区根目录那份是 agent 就地读取用的。

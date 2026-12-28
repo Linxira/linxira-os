@@ -1,8 +1,8 @@
-# Linxira OS Repository Strategy
+# Linxira Repository Strategy
 
 ## 1. Bootstrap Model
 
-Linxira OS does not need a full self-hosted Arch mirror to publish its first
+Linxira does not need a full self-hosted Arch mirror to publish its first
 release. The bootstrap model separates ownership and update responsibility:
 
 ```text

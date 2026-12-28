@@ -1,4 +1,4 @@
-# Linxira OS · 发布与测试规范 (Release Standard)
+# Linxira · 发布与测试规范 (Release Standard)
 
 > 本文件是**发布/测试的唯一权威规范**。工作区总纲见工作区根 `AGENTS.md`。
 > release manifest 的字段规格见 [`releases/README.md`](../releases/README.md) 与

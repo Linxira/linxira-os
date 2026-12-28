@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://linxira.org/schemas/release-manifest-v1.json",
-  "title": "Linxira OS release manifest",
+  "title": "Linxira release manifest",
   "type": "object",
   "additionalProperties": false,
   "required": [

@@ -1,4 +1,4 @@
-# Linxira OS Roadmap
+# Linxira Roadmap
 
 只保留通往正式版的路线。与发布无关的事项放在最后，不占用发布排期。
 
@@ -93,5 +93,5 @@ Bio SDK 与知识库为选装软件，不进入默认基线。
 
 - Arch Linux ARM 版本（无限期耽搁）：原计划基于 Arch Linux ARM 适配部分特殊芯片设备；
   现无限期搁置，仅在 NVIDIA 发布下一代 DGX 且项目具备相应预算后再重新评估。目前尚未发布，
-  没有固定日期，也不是当前产品承诺。Linxira OS 与 Arch Linux ARM 项目无隶属或背书关系，
+  没有固定日期，也不是当前产品承诺。Linxira 与 Arch Linux ARM 项目无隶属或背书关系，
   也不是 Arch Linux ARM 官方版本。见 [ADR 0004](adr/0004-defer-arch-linux-arm-edition.md)。

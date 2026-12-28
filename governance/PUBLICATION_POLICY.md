@@ -1,4 +1,4 @@
-# Linxira OS · 公开内容与推送规范
+# Linxira · 公开内容与推送规范
 
 > 本文是博客、RSS、官网首页与系统内 Welcome 新闻页的**唯一内容分发规范**。
 > 内容源在 `Linxira-OS.github.io`：`src/posts/`（新文章）与 `src/data/blog.ts`

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""校验 Linxira OS 文档：ADR 索引与 Markdown 相对链接。
+"""校验 Linxira 文档：ADR 索引与 Markdown 相对链接。
 
 - docs/adr/README.md 索引表的每一行链接目标必须存在。
 - docs/adr/ 下除 README.md 与 template.md 外的每条记录必须在索引表中有链接。
